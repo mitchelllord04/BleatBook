@@ -73,7 +73,6 @@ function AnimalDetails() {
     ["Last Trim", animal.lastTrim],
     ["Due Date", animal.dueDate],
     ["Treatment", animal.treatmentDate],
-    ["Vaccination", animal.vaccinationDate],
     ["Medications", animal.meds],
     ["Vaccinations", animal.vaccinations],
     ["Notes", animal.notes],
